@@ -1,0 +1,14 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "netlify.toml",
+      ".gitignore",
+      ".firebaserc",
+      ".netlify/**",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

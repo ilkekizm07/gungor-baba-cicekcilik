@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Güngör Baba Çiçekçilik | Antalya Muratpaşa Taze Buket & Özel Aranjman</title>
+  <meta name="description" content="Antalya Muratpaşa Güngör Baba Çiçekçilik. Komisyonsuz, doğrudan dükkandan aynı gün teslimat taze gül buketleri, kutuda çiçek, orkide ve gelin çiçeği siparişleri." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Üst Duyuru Bandı -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div>
+        <span class="top-bar-highlight">Muratpaşa İçi Ücretsiz Kurye</span> &bull; 2.500 ₺ üzeri tüm Antalya'ya ücretsiz aynı gün teslimat
+      </div>
+      <div class="top-bar-links">
+        <a id="topPhoneLink" href="tel:+905415649897">📞 +90 541 564 98 97</a>
+        <a href="#iletisim">📍 Yüksekalan / Muratpaşa</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <div class="brand-monogram">GB</div>
+        <div class="brand-text">
+          <strong id="navBrandName">Güngör Baba Çiçekçilik</strong>
+          <span>Antalya • Botanik Butik</span>
+        </div>
+      </a>
+
+      <nav aria-label="Ana Menü">
+        <ul class="nav-links">
+          <li><a href="#koleksiyon">Koleksiyon</a></li>
+          <li><a href="#buket-tasarla">Kendi Buketini Tasarla</a></li>
+          <li><a href="#avantajlar">Neden Biz?</a></li>
+          <li><a href="#kurumsal">Gelin &amp; Organizasyon</a></li>
+          <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="openFavBtn" title="Favorilerim" aria-label="Favorilerim">
+          ♡
+          <span class="badge-count" id="favCount" style="display:none;">0</span>
+        </button>
+        <button class="cart-btn-pill" id="openCartBtn" aria-label="Sepetim">
+          <span>Sepet</span>
+          <span class="cart-pill-badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-eyebrow">✦ Antalya Muratpaşa • Aracısız Direkt Dükkan</span>
+        <h1>Her Dalında <em>Tazelik</em>, Her Bukette Zarafet.</h1>
+        <p class="hero-desc">
+          Aracı platform komisyonu ödemeden, doğrudan Yüksekalan atölyemizden özenle hazırlanan Ekvador gülleri, şakayıklar ve özel tasarım aranjmanlar 2 saat içinde sevdiklerinizin kapısında.
+        </p>
+        <div class="hero-cta">
+          <a href="#koleksiyon" class="btn btn-gold">Koleksiyonu İncele ↓</a>
+          <a href="#buket-tasarla" class="btn btn-outline-light">Kendi Buketini Tasarla</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item">
+            <strong>2 Saat</strong>
+            <span>Antalya İçi Hızlı Teslimat</span>
+          </div>
+          <div class="trust-item">
+            <strong>%0 Komisyon</strong>
+            <span>Doğrudan Çiçekçiden Fiyat</span>
+          </div>
+          <div class="trust-item">
+            <strong>7/24</strong>
+            <span>WhatsApp Canlı Sipariş &amp; Fotoğraf Onayı</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- USP Strip -->
+  <section class="usp-strip">
+    <div class="container usp-grid">
+      <div class="usp-card">
+        <div class="usp-icon">🌹</div>
+        <div>
+          <strong>Günlük Sabah Kesimi</strong>
+          <span>Mezattan her sabah taze seçilen güller</span>
+        </div>
+      </div>
+      <div class="usp-card">
+        <div class="usp-icon">📸</div>
+        <div>
+          <strong>Gönderim Öncesi Fotoğraf</strong>
+          <span>Buketiniz yola çıkmadan WhatsApp'tan onay</span>
+        </div>
+      </div>
+      <div class="usp-card">
+        <div class="usp-icon">🛵</div>
+        <div>
+          <strong>Soğuk Zincir Özel Kurye</strong>
+          <span>Antalya sıcağında yıpranmadan teslim</span>
+        </div>
+      </div>
+      <div class="usp-card">
+        <div class="usp-icon">💌</div>
+        <div>
+          <strong>Ücretsiz İmzalı Kart</strong>
+          <span>Özel dokulu zarf içinde kişisel notunuz</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Koleksiyon -->
+  <section class="section" id="koleksiyon">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Seçkin Koleksiyon</span>
+          <h2 class="section-title">Buketler &amp; Özel Aranjmanlar</h2>
+        </div>
+        <p class="section-subtitle">
+          Tüm ürünlerde boyut seçebilir, çikolata veya cam vazo ekleyebilir ve tek tıkla WhatsApp üzerinden siparişinizi tamamlayabilirsiniz.
+        </p>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="filter-row">
+          <div class="category-pills" id="categoryPills">
+            <button class="pill-btn active" data-cat="all">Tümü</button>
+            <button class="pill-btn" data-cat="gul">Gül Buketleri</button>
+            <button class="pill-btn" data-cat="ozel">Özel Tasarım</button>
+            <button class="pill-btn" data-cat="kutu">Kutuda Çiçek</button>
+            <button class="pill-btn" data-cat="vazo">Vazo Aranjmanı</button>
+            <button class="pill-btn" data-cat="saksi">Saksı &amp; Orkide</button>
+            <button class="pill-btn" data-cat="gelin">Gelin &amp; Söz</button>
+            <button class="pill-btn" data-cat="mevsim">Mevsim</button>
+          </div>
+          <div class="search-sort">
+            <div class="search-box">
+              <span class="search-icon">🔍</span>
+              <input type="text" id="searchInput" placeholder="Gül, orkide, şakayık ara..." />
+            </div>
+            <select id="sortSelect" class="select-clean" aria-label="Sıralama">
+              <option value="featured">Önerilen Sıralama</option>
+              <option value="price-asc">Fiyat: Artan</option>
+              <option value="price-desc">Fiyat: Azalan</option>
+              <option value="rating">En Yüksek Puan</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="occasion-bar" id="occasionBar">
+          <span class="occasion-label">Özel Gün:</span>
+          <button class="chip-btn active" data-occ="all">Hepsi</button>
+          <button class="chip-btn" data-occ="sevgili">❤️ Sevgiliye</button>
+          <button class="chip-btn" data-occ="dogumgunu">🎂 Doğum Günü</button>
+          <button class="chip-btn" data-occ="yildonumu">💍 Yıldönümü</button>
+          <button class="chip-btn" data-occ="yeniis">🏢 Yeni İş / Tebrik</button>
+          <button class="chip-btn" data-occ="gecmisolsun">🌿 Geçmiş Olsun</button>
+          <button class="chip-btn" data-occ="tesekkur">✨ Teşekkür</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- İnteraktif Kendi Buketini Tasarla -->
+  <section class="section section-sand" id="buket-tasarla">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Atölye Deneyimi</span>
+          <h2 class="section-title">Kendi Buketini Tasarla</h2>
+        </div>
+        <p class="section-subtitle">
+          Çiçek türünü, dal sayısını ve ambalaj tarzını kendin seç; fiyatı anında gör ve tek tıkla sepete ekle.
+        </p>
+      </div>
+
+      <div class="builder-layout">
+        <div class="builder-panel">
+          <div class="builder-step">
+            <div class="builder-step-title">
+              <span>1. Ana Çiçek Seçimi</span>
+              <small id="builderFlowerUnit">95 ₺ / dal</small>
+            </div>
+            <div class="option-grid" id="builderFlowers"></div>
+          </div>
+
+          <div class="builder-step">
+            <div class="builder-step-title">
+              <span>2. Dal Sayısı</span>
+              <strong id="builderStemLabel" style="color:var(--gold);font-size:1.05rem;">21 Dal</strong>
+            </div>
+            <div class="stem-slider-box">
+              <input type="range" min="9" max="51" step="2" value="21" id="stemSlider" class="stem-slider" />
+              <div class="stem-marks">
+                <span>9 Dal (Zarif)</span>
+                <span>21 Dal (Klasik)</span>
+                <span>35 Dal (Görkemli)</span>
+                <span>51 Dal (VIP)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="builder-step">
+            <div class="builder-step-title">
+              <span>3. Ambalaj &amp; Sunum Tarzı</span>
+            </div>
+            <div class="option-grid" id="builderWraps"></div>
+          </div>
+
+          <div class="builder-step">
+            <div class="builder-step-title">
+              <span>4. Yeşillik &amp; Dokunuş</span>
+            </div>
+            <div class="option-grid" id="builderGreenery"></div>
+          </div>
+        </div>
+
+        <aside class="builder-summary">
+          <h3>Özel Tasarım Özeti</h3>
+          <ul class="summary-rows">
+            <li><span>Ana Çiçek</span><strong id="sumFlower">-</strong></li>
+            <li><span>Dal Adedi</span><strong id="sumStems">21 Dal</strong></li>
+            <li><span>Ambalaj</span><strong id="sumWrap">-</strong></li>
+            <li><span>Yeşillik</span><strong id="sumGreenery">-</strong></li>
+            <li><span>Hediye Kartı</span><strong>Ücretsiz</strong></li>
+          </ul>
+          <div class="builder-total">
+            <span>Tahmini Tutar</span>
+            <strong id="sumPrice">0 ₺</strong>
+          </div>
+          <button class="btn btn-gold" id="addCustomToCartBtn" style="width:100%;">
+            Özel Buketi Sepete Ekle +
+          </button>
+          <p style="font-size:0.78rem;color:rgba(250,247,242,0.72);margin-top:12px;text-align:center;">
+            Siparişiniz atölyemizde hazırlandığında teslimat öncesi fotoğrafı WhatsApp'tan paylaşılır.
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Neden Direkt Dükkan? -->
+  <section class="section section-forest" id="avantajlar">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Güngör Baba Farkı</span>
+          <h2 class="section-title">Neden Aracısız Direkt Sipariş?</h2>
+        </div>
+        <p class="section-subtitle">
+          Büyük aracı siteler sipariş başına yüksek komisyon keserken, biz bütçenizin tamamını buketinizin dolgunluğuna ve tazeliğine harcıyoruz.
+        </p>
+      </div>
+
+      <div class="advantage-grid">
+        <div class="adv-card">
+          <div class="adv-num">01</div>
+          <h3>Daha Dolgun Buket, Adil Fiyat</h3>
+          <p>Aracı komisyonu olmadığı için aynı bütçeyle çok daha taze, daha fazla dallı ve özenle seçilmiş birinci sınıf çiçekler gönderirsiniz.</p>
+        </div>
+        <div class="adv-card">
+          <div class="adv-num">02</div>
+          <h3>Sürpriz Değil, Fotoğraflı Onay</h3>
+          <p>"Görseldekiyle alakasız çiçek geldi" derdi yok. Buketiniz hazırlanır hazırlanmaz fotoğrafı WhatsApp üzerinden onayınıza sunulur.</p>
+        </div>
+        <div class="adv-card">
+          <div class="adv-num">03</div>
+          <h3>Yüksekalan'dan Tüm Antalya'ya</h3>
+          <p>Muratpaşa merkezdeki atölyemizden Lara, Konyaaltı, Kepez ve çevre ilçelere kendi soğutmalı kuryemizle hızlı teslimat yapıyoruz.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Müşteri Yorumları -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Mutlu Müşteriler</span>
+          <h2 class="section-title">Antalya'nın Güvendiği Çiçekçi</h2>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p>"Yıldönümümüz için 25'li Ekvador gülü sipariş ettim. 1 saat geçmeden hem hazırlanan buketin fotoğrafını attılar hem de Lara'ya tam saatinde teslim ettiler. Güller bir hafta taze kaldı."</p>
+          <div class="review-author">
+            <strong>Emre K.</strong>
+            <span>Lara • Muratpaşa</span>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p>"Kız isteme merasimimiz için özel beyaz gül aranjmanı ve çikolata yaptırdık. Hem fiyat olarak çok makul hem de görsel olarak herkes hayran kaldı. Ellerinize sağlık."</p>
+          <div class="review-author">
+            <strong>Selin &amp; Burak</strong>
+            <span>Konyaaltı • Antalya</span>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p>"Şehir dışından annemin doğum günü için WhatsApp üzerinden orkide seçtim. Seramik saksısı ve zarif not kartıyla kusursuz teslim edildi. Artık tek adresimiz Güngör Baba."</p>
+          <div class="review-author">
+            <strong>Zeynep A.</strong>
+            <span>Muratpaşa • Antalya</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gelin, Organizasyon & İletişim -->
+  <section class="section section-sand" id="kurumsal">
+    <div class="container contact-grid" id="iletisim">
+      <div class="info-card">
+        <span class="section-eyebrow">Atölye &amp; İletişim</span>
+        <h2 class="section-title" style="font-size:2.2rem;margin-bottom:8px;">Dükkânımıza Bekleriz</h2>
+        <p style="color:var(--muted);font-size:0.92rem;">
+          İsterseniz yüksek tazelikteki günlük çiçeklerimizi atölyemizde görerek seçebilir, isterseniz WhatsApp'tan anında sipariş verebilirsiniz.
+        </p>
+
+        <ul class="info-list">
+          <li>
+            <div class="info-icon">📍</div>
+            <div>
+              <strong>Adres</strong>
+              <span id="infoAddress">Yüksekalan Mah. 516. Sok. Sofular Apt. No: 35/A, Muratpaşa / Antalya</span>
+            </div>
+          </li>
+          <li>
+            <div class="info-icon">📞</div>
+            <div>
+              <strong>Telefon &amp; WhatsApp</strong>
+              <span id="infoPhone">+90 541 564 98 97</span>
+            </div>
+          </li>
+          <li>
+            <div class="info-icon">🕒</div>
+            <div>
+              <strong>Çalışma Saatleri</strong>
+              <span id="infoHours">Her Gün 08:30 – 23:30 • 7/24 Acil WhatsApp Sipariş</span>
+            </div>
+          </li>
+        </ul>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a id="mapsBtn" href="#" target="_blank" rel="noopener" class="btn btn-outline">📍 Yol Tarifi Al</a>
+          <a id="directWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 WhatsApp'tan Yaz</a>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <span class="section-eyebrow">Özel Gün &amp; Kurumsal</span>
+        <h2 class="section-title" style="font-size:2.1rem;margin-bottom:8px;">Düğün, Nişan &amp; Açılış Teklifi</h2>
+        <p style="color:var(--muted);font-size:0.9rem;margin-bottom:20px;">
+          Gelin arabası süsleme, kız isteme buketi, açılış çelengi veya haftalık ofis/otel çiçek aboneliği için 1 dakikada teklif alın.
+        </p>
+
+        <form id="quoteForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="qName">Adınız Soyadınız *</label>
+              <input type="text" id="qName" required placeholder="Örn: Mehmet Yılmaz" />
+            </div>
+            <div class="form-group">
+              <label for="qPhone">Telefon Numaranız *</label>
+              <input type="tel" id="qPhone" required placeholder="05XX XXX XX XX" />
+            </div>
+            <div class="form-group">
+              <label for="qType">Hizmet Türü</label>
+              <select id="qType">
+                <option>Kız İsteme / Söz Buketi</option>
+                <option>Gelin Buketi &amp; Gelin Arabası</option>
+                <option>Açılış / Tören Çelengi</option>
+                <option>Otel / Restoran / Ofis Aboneliği</option>
+                <option>Özel Toplu Sipariş</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="qDate">Etkinlik Tarihi</label>
+              <input type="date" id="qDate" />
+            </div>
+            <div class="form-group full">
+              <label for="qNote">Detaylar / Renk Tercihi / Tahmini Bütçe</label>
+              <textarea id="qNote" rows="3" placeholder="Örn: Beyaz-yeşil tonlarda söz buketi ve 50'li isteme çikolatası..."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">
+            WhatsApp ile Hızlı Teklif Al →
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 id="footerBrand">Güngör Baba Çiçekçilik</h4>
+          <p style="font-size:0.86rem;line-height:1.65;">
+            Antalya Muratpaşa'da taze kesim çiçekler, el yapımı özel buketler ve komisyonsuz hızlı teslimat. Sevdiklerinize en doğal haliyle ulaşın.
+          </p>
+        </div>
+        <div>
+          <h4>Kategoriler</h4>
+          <ul>
+            <li><a href="#koleksiyon" data-quick-cat="gul">Ekvador Gül Buketleri</a></li>
+            <li><a href="#koleksiyon" data-quick-cat="kutu">Kadife Kutuda Çiçek</a></li>
+            <li><a href="#koleksiyon" data-quick-cat="saksi">Orkide &amp; Saksı Bitkileri</a></li>
+            <li><a href="#koleksiyon" data-quick-cat="gelin">Gelin &amp; Söz Çiçekleri</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hızlı Erişim</h4>
+          <ul>
+            <li><a href="#buket-tasarla">Kendi Buketini Tasarla</a></li>
+            <li><a href="#avantajlar">Neden Komisyonsuz?</a></li>
+            <li><a href="#kurumsal">Kurumsal &amp; Çelenk</a></li>
+            <li><a href="#iletisim">Yol Tarifi &amp; İletişim</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Teslimat Bölgeleri</h4>
+          <p style="font-size:0.85rem;">
+            Muratpaşa (Ücretsiz) • Lara • Konyaaltı • Kepez • Aksu • Döşemealtı — Aynı gün 2 saatte özel kurye teslimatı.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Güngör Baba Çiçekçilik • Antalya. Tüm hakları saklıdır.</span>
+        <button class="admin-trigger" id="openAdminBtn">⚙️ İşletme Fiyat &amp; Stok Paneli (Demo)</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Yüzen WhatsApp Butonu -->
+  <a class="wa-float" id="floatWaBtn" href="#" target="_blank" rel="noopener" aria-label="WhatsApp Hızlı Sipariş">
+    💬 <span>WhatsApp Sipariş</span>
+  </a>
+
+  <!-- Karartma Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Sepet Çekmecesi -->
+  <aside class="drawer" id="cartDrawer" aria-label="Alışveriş Sepeti">
+    <div class="drawer-header">
+      <h3>Sepetim (<span id="drawerCartCount">0</span>)</h3>
+      <button class="close-btn" data-close-drawer aria-label="Kapat">✕</button>
+    </div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-footer" id="cartFooter"></div>
+  </aside>
+
+  <!-- Favoriler Çekmecesi -->
+  <aside class="drawer" id="favDrawer" aria-label="Favorilerim">
+    <div class="drawer-header">
+      <h3>Favorilerim</h3>
+      <button class="close-btn" data-close-drawer aria-label="Kapat">✕</button>
+    </div>
+    <div class="drawer-body" id="favBody"></div>
+  </aside>
+
+  <!-- Ürün Detay & Özelleştirme Modalı -->
+  <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" data-close-modal aria-label="Kapat">✕</button>
+      <div class="modal-product-grid" id="productModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Sipariş Fişi / WhatsApp Onay Modalı -->
+  <div class="modal" id="receiptModal" role="dialog" aria-modal="true">
+    <div class="modal-card modal-narrow">
+      <button class="modal-close" data-close-modal aria-label="Kapat">✕</button>
+      <span class="section-eyebrow">Siparişiniz Hazır</span>
+      <h3 style="font-family:var(--font-serif);font-size:2rem;color:var(--forest);margin-bottom:6px;">WhatsApp Sipariş Fişiniz</h3>
+      <p style="font-size:0.88rem;color:var(--muted);">
+        Aşağıdaki özet doğrudan Güngör Baba Çiçekçilik WhatsApp hattına aktarılır. Gönderdikten sonra ekibimiz hazırlık ve fotoğraf onayı için hemen dönüş yapar.
+      </p>
+      <pre class="receipt-pre" id="receiptText"></pre>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a id="receiptWaLink" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp" style="flex:1;">💬 WhatsApp'ta Gönder</a>
+        <button id="copyReceiptBtn" class="btn btn-outline">📋 Metni Kopyala</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- İşletme Demo Yönetim Paneli Modalı -->
+  <div class="modal" id="adminModal" role="dialog" aria-modal="true">
+    <div class="modal-card modal-narrow">
+      <button class="modal-close" data-close-modal aria-label="Kapat">✕</button>
+      <span class="section-eyebrow">İşletme Yönetim Paneli (Canlı Demo)</span>
+      <h3 style="font-family:var(--font-serif);font-size:1.95rem;color:var(--forest);margin-bottom:6px;">Fiyat, Stok &amp; WhatsApp Ayarları</h3>
+      <p style="font-size:0.85rem;color:var(--muted);margin-bottom:18px;">
+        Bu panelde yaptığınız fiyat, stok veya numara değişiklikleri sitede anında uygulanır.
+      </p>
+
+      <div class="form-grid" style="margin-bottom:14px;">
+        <div class="form-group">
+          <label for="cfgPhone">WhatsApp Numarası (905...)</label>
+          <input type="text" id="cfgPhone" />
+        </div>
+        <div class="form-group">
+          <label for="cfgPhoneDisplay">Görünen Telefon</label>
+          <input type="text" id="cfgPhoneDisplay" />
+        </div>
+        <div class="form-group full">
+          <label for="cfgAddress">Dükkan Adresi</label>
+          <input type="text" id="cfgAddress" />
+        </div>
+      </div>
+
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>Ürün</th>
+            <th>Fiyat (₺)</th>
+            <th>Stok</th>
+          </tr>
+        </thead>
+        <tbody id="adminProductRows"></tbody>
+      </table>
+
+      <div style="display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;margin-top:18px;">
+        <button class="btn btn-outline" id="resetAdminBtn">Varsayılana Sıfırla</button>
+        <button class="btn btn-primary" id="saveAdminBtn">Değişiklikleri Uygula ✓</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Bildirim Alanı -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
